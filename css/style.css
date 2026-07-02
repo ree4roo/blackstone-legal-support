@@ -1,0 +1,9 @@
+body{font-family:Arial,sans-serif;margin:0;color:#222;background:#f4f6f8}
+header{background:#0B2341;color:#fff;padding:18px 40px;display:flex;justify-content:space-between;align-items:center}
+nav a{color:#fff;text-decoration:none;margin-left:18px}
+.hero{padding:80px 40px;background:#0B2341;color:#fff;text-align:center}
+.btn{display:inline-block;background:#C7A449;color:#0B2341;padding:12px 22px;border-radius:6px;text-decoration:none;font-weight:bold}
+section{max-width:1000px;margin:auto;padding:40px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#fff;padding:20px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+footer{background:#0B2341;color:#fff;text-align:center;padding:20px;margin-top:40px}
